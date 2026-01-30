@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dating App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Dating App</h2>
+
+<!-- Auth -->
+<div id="auth">
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- Profile -->
+<div id="profile" style="display:none;">
+  <input id="name" placeholder="Name">
+  <textarea id="bio" placeholder="Personality"></textarea>
+  <input type="file" id="photo">
+  <button onclick="saveProfile()">Save Profile</button>
+</div>
+
+<hr>
+
+<!-- Profiles -->
+<div id="profiles"></div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+
+<script src="auth.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
